@@ -1,0 +1,39 @@
+C:\Users\User\Porgramas de WF\SistemaAlquiler\SistemaAlquiler\bin\Debug\net8.0-windows\SistemaAlquiler.exe
+C:\Users\User\Porgramas de WF\SistemaAlquiler\SistemaAlquiler\bin\Debug\net8.0-windows\SistemaAlquiler.deps.json
+C:\Users\User\Porgramas de WF\SistemaAlquiler\SistemaAlquiler\bin\Debug\net8.0-windows\SistemaAlquiler.runtimeconfig.json
+C:\Users\User\Porgramas de WF\SistemaAlquiler\SistemaAlquiler\bin\Debug\net8.0-windows\SistemaAlquiler.dll
+C:\Users\User\Porgramas de WF\SistemaAlquiler\SistemaAlquiler\bin\Debug\net8.0-windows\SistemaAlquiler.pdb
+C:\Users\User\Porgramas de WF\SistemaAlquiler\SistemaAlquiler\obj\Debug\net8.0-windows\SistemaAlquiler.Form1.resources
+C:\Users\User\Porgramas de WF\SistemaAlquiler\SistemaAlquiler\obj\Debug\net8.0-windows\SistemaAlquiler.Uc_Cliente.resources
+C:\Users\User\Porgramas de WF\SistemaAlquiler\SistemaAlquiler\obj\Debug\net8.0-windows\SistemaAlquiler.Uc_Maquinaria.resources
+C:\Users\User\Porgramas de WF\SistemaAlquiler\SistemaAlquiler\obj\Debug\net8.0-windows\SistemaAlquiler.Uc_Resumen.resources
+C:\Users\User\Porgramas de WF\SistemaAlquiler\SistemaAlquiler\obj\Debug\net8.0-windows\SistemaAlquiler.csproj.GenerateResource.cache
+C:\Users\User\Porgramas de WF\SistemaAlquiler\SistemaAlquiler\obj\Debug\net8.0-windows\SistemaAlquiler.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Porgramas de WF\SistemaAlquiler\SistemaAlquiler\obj\Debug\net8.0-windows\SistemaAlquiler.AssemblyInfoInputs.cache
+C:\Users\User\Porgramas de WF\SistemaAlquiler\SistemaAlquiler\obj\Debug\net8.0-windows\SistemaAlquiler.AssemblyInfo.cs
+C:\Users\User\Porgramas de WF\SistemaAlquiler\SistemaAlquiler\obj\Debug\net8.0-windows\SistemaAlquiler.csproj.CoreCompileInputs.cache
+C:\Users\User\Porgramas de WF\SistemaAlquiler\SistemaAlquiler\obj\Debug\net8.0-windows\SistemaAlquiler.dll
+C:\Users\User\Porgramas de WF\SistemaAlquiler\SistemaAlquiler\obj\Debug\net8.0-windows\refint\SistemaAlquiler.dll
+C:\Users\User\Porgramas de WF\SistemaAlquiler\SistemaAlquiler\obj\Debug\net8.0-windows\SistemaAlquiler.pdb
+C:\Users\User\Porgramas de WF\SistemaAlquiler\SistemaAlquiler\obj\Debug\net8.0-windows\SistemaAlquiler.genruntimeconfig.cache
+C:\Users\User\Porgramas de WF\SistemaAlquiler\SistemaAlquiler\obj\Debug\net8.0-windows\ref\SistemaAlquiler.dll
+C:\Users\navar\Desktop\SistemaAlquiler\SistemaAlquiler\SistemaAlquiler\bin\Debug\net8.0-windows\SistemaAlquiler.exe
+C:\Users\navar\Desktop\SistemaAlquiler\SistemaAlquiler\SistemaAlquiler\bin\Debug\net8.0-windows\SistemaAlquiler.deps.json
+C:\Users\navar\Desktop\SistemaAlquiler\SistemaAlquiler\SistemaAlquiler\bin\Debug\net8.0-windows\SistemaAlquiler.runtimeconfig.json
+C:\Users\navar\Desktop\SistemaAlquiler\SistemaAlquiler\SistemaAlquiler\bin\Debug\net8.0-windows\SistemaAlquiler.dll
+C:\Users\navar\Desktop\SistemaAlquiler\SistemaAlquiler\SistemaAlquiler\bin\Debug\net8.0-windows\SistemaAlquiler.pdb
+C:\Users\navar\Desktop\SistemaAlquiler\SistemaAlquiler\SistemaAlquiler\obj\Debug\net8.0-windows\SistemaAlquiler.Form1.resources
+C:\Users\navar\Desktop\SistemaAlquiler\SistemaAlquiler\SistemaAlquiler\obj\Debug\net8.0-windows\SistemaAlquiler.Uc_Cliente.resources
+C:\Users\navar\Desktop\SistemaAlquiler\SistemaAlquiler\SistemaAlquiler\obj\Debug\net8.0-windows\SistemaAlquiler.Uc_Maquinaria.resources
+C:\Users\navar\Desktop\SistemaAlquiler\SistemaAlquiler\SistemaAlquiler\obj\Debug\net8.0-windows\SistemaAlquiler.Uc_Resumen.resources
+C:\Users\navar\Desktop\SistemaAlquiler\SistemaAlquiler\SistemaAlquiler\obj\Debug\net8.0-windows\SistemaAlquiler.csproj.GenerateResource.cache
+C:\Users\navar\Desktop\SistemaAlquiler\SistemaAlquiler\SistemaAlquiler\obj\Debug\net8.0-windows\SistemaAlquiler.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\navar\Desktop\SistemaAlquiler\SistemaAlquiler\SistemaAlquiler\obj\Debug\net8.0-windows\SistemaAlquiler.AssemblyInfoInputs.cache
+C:\Users\navar\Desktop\SistemaAlquiler\SistemaAlquiler\SistemaAlquiler\obj\Debug\net8.0-windows\SistemaAlquiler.AssemblyInfo.cs
+C:\Users\navar\Desktop\SistemaAlquiler\SistemaAlquiler\SistemaAlquiler\obj\Debug\net8.0-windows\SistemaAlquiler.csproj.CoreCompileInputs.cache
+C:\Users\navar\Desktop\SistemaAlquiler\SistemaAlquiler\SistemaAlquiler\obj\Debug\net8.0-windows\SistemaAlquiler.dll
+C:\Users\navar\Desktop\SistemaAlquiler\SistemaAlquiler\SistemaAlquiler\obj\Debug\net8.0-windows\refint\SistemaAlquiler.dll
+C:\Users\navar\Desktop\SistemaAlquiler\SistemaAlquiler\SistemaAlquiler\obj\Debug\net8.0-windows\SistemaAlquiler.pdb
+C:\Users\navar\Desktop\SistemaAlquiler\SistemaAlquiler\SistemaAlquiler\obj\Debug\net8.0-windows\SistemaAlquiler.genruntimeconfig.cache
+C:\Users\navar\Desktop\SistemaAlquiler\SistemaAlquiler\SistemaAlquiler\obj\Debug\net8.0-windows\ref\SistemaAlquiler.dll
+C:\Users\navar\Desktop\SistemaAlquiler\SistemaAlquiler\SistemaAlquiler\obj\Debug\net8.0-windows\SistemaAlquiler.Uc_RentasGuardadas.resources
